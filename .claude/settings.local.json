@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xargs grep *)",
+      "Bash(xargs cat *)",
+      "Bash(mvn compile *)",
+      "Bash(Get-ChildItem -Path \"C:\\\\2 курс 2 семестр\\\\курсовая прогсп\\\\курсовая сони\\\\пояснительная_записка_актуальная\\\\код\" -Recurse)",
+      "Bash(Select-Object -First 50)",
+      "Bash(Format-List FullName)"
+    ]
+  }
+}
